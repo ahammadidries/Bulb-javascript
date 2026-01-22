@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding :0;
+    box-sizing: border-box;
+}
+
+
+#image {
+    width: 256px;
+    height: 384px;
+}
+
+button {
+    margin-left: 25px;
+    width: 150px;
+    height: 90px;
+    color: white;
+    font-weight: 400;
+    font-size: 24px;
+    border-radius: 10px;
+    border: none;
+    font-weight: bold;
+}
+
+button:hover {
+    border: 2px solid black;
+}
+
+span {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+div.bulb {
+    display: flex;
+    justify-content: center;
+    height: 500px;
+}
+
+.green {
+    background-color: green;
+}
+.pink {
+    background-color: pink;
+}
+.red {
+    background-color: red;
+}
+.orange {
+    background-color: orange;
+}
+.violet {
+    background-color: violet;
+}
+.off {
+    background-color: black;
+}
+
+
